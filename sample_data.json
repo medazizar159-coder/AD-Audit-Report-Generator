@@ -1,0 +1,18 @@
+{
+  "domain": "contoso.local",
+  "date": "2026-11-26",
+  "domain_properties": [["Domain functional level", "Windows2012R2Domain"], ["Domain controllers", "AD-DC01"], ["PDC emulator", "AD-DC01.contoso.local"]],
+  "password_policy": [["Minimum length", "8"], ["Complexity", "True"], ["Max age (days)", "90"], ["Lockout threshold", "5"]],
+  "users": [["Direction", 3, 3], ["Operations/Aerien", 6, 6], ["Operations/Maritime-Route", 8, 8], ["Commercial", 6, 6], ["Qualite", 4, 4], ["Comptabilite", 5, 5], ["Facturation", 4, 3]],
+  "ous": [["OU=Direction", "Management"], ["OU=Operations", "Air and sea/road operations"], ["OU=Commercial", "Sales"]],
+  "groups": [["GG-Direction", 3], ["GG-Operations", 14], ["GG-Commercial", 6]],
+  "gpos": [["Block-USB-Storage", "AllSettingsEnabled"], ["Password-Complexity", "AllSettingsEnabled"], ["Restrict-ControlPanel", "AllSettingsEnabled"]],
+  "dns": [["contoso.local", "Primary"], ["1.168.192.in-addr.arpa", "Primary"]],
+  "machines": [["AD-DC01", "Domain Controller", "Windows Server 2012 R2"], ["PC-001", "Workstation", "Windows 10 Pro"]],
+  "backup": [["Tool", "wbadmin (System State)"], ["Last success (days ago)", "12"]],
+  "metrics": {
+    "dc_count": 1, "min_password_length": 8, "complexity_enabled": true, "lockout_threshold": 5,
+    "never_expire_count": 2, "stale_accounts_90d": 3, "domain_admins": 4,
+    "eol_os_count": 1, "backup_age_days": 12, "backup_offhost": false
+  }
+}
